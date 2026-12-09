@@ -1,0 +1,14 @@
+{
+  "name": "webtzm",
+  "owner": {
+    "name": "Webtzm",
+    "email": "support@webtzm.com"
+  },
+  "plugins": [
+    {
+      "name": "webtzm",
+      "source": "./",
+      "description": "Put a working form on any website, or publish a small site with its forms built in, with submissions landing in your Google Sheet or your Webtzm Inbox."
+    }
+  ]
+}
