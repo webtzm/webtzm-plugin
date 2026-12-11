@@ -1,5 +1,6 @@
 {
   "name": "webtzm",
+  "displayName": "Webtzm",
   "version": "1.0.0",
   "description": "Put a working form on any website, or publish a small site with its forms built in, with submissions landing in your Google Sheet or your Webtzm Inbox.",
   "author": {
@@ -9,6 +10,9 @@
   },
   "homepage": "https://webtzm.com/docs/ai-assistants",
   "privacyPolicyUrl": "https://webtzm.com/privacy",
+  "termsOfServiceUrl": "https://webtzm.com/terms",
+  "documentationUrl": "https://webtzm.com/docs/ai-assistants",
+  "supportUrl": "https://webtzm.com/contact",
   "repository": "https://github.com/webtzm/webtzm-plugin",
   "keywords": [
     "forms",
