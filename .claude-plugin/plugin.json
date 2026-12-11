@@ -8,6 +8,7 @@
     "url": "https://webtzm.com"
   },
   "homepage": "https://webtzm.com/docs/ai-assistants",
+  "privacyPolicyUrl": "https://webtzm.com/privacy",
   "repository": "https://github.com/webtzm/webtzm-plugin",
   "keywords": [
     "forms",

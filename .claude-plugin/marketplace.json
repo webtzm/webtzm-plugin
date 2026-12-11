@@ -4,6 +4,9 @@
     "name": "Webtzm",
     "email": "support@webtzm.com"
   },
+  "metadata": {
+    "description": "The Webtzm plugin for Claude Code: website forms that deliver to Google Sheets, and small sites with their forms built in."
+  },
   "plugins": [
     {
       "name": "webtzm",
